@@ -1,0 +1,161 @@
+{
+  "schema": "sciviz-plan/1",
+  "case_id": "SELFTEST-SYNTHETIC-ONLY",
+  "source": {
+    "type": "case_json",
+    "path": "records"
+  },
+  "headline": "Auto-planned from the task text: 3 explicitly requested figure(s) and 0 data-shape figure(s), at most 4 figures.",
+  "theme": {
+    "width_mm": 90.0,
+    "formats": [
+      "png",
+      "pdf"
+    ],
+    "dpi": 300
+  },
+  "cleaning": {
+    "missing_codes": [],
+    "duplicates": {
+      "action": "flag"
+    },
+    "outliers": {
+      "columns": "auto",
+      "method": "iqr"
+    }
+  },
+  "figures": [
+    {
+      "kind": "scatter",
+      "data": {
+        "x": "x1",
+        "y": "y",
+        "hue": "group"
+      },
+      "labels": {
+        "x": "X1",
+        "y": "Y",
+        "hue": "Group"
+      },
+      "title": "Y against X1 by Group",
+      "statistics": {
+        "correlation": "pearson",
+        "regression": true,
+        "by_group": true,
+        "alpha": 0.05
+      },
+      "source_line": "1. Plot y against x1 with a scatter plot coloured by group, with a regression line.",
+      "id": "scatter_x1_y_group"
+    },
+    {
+      "kind": "group_comparison",
+      "data": {
+        "x": "group",
+        "y": "y"
+      },
+      "labels": {
+        "x": "Group",
+        "y": "Y"
+      },
+      "title": "Y by Group",
+      "aesthetics": {
+        "mark": "box_strip"
+      },
+      "statistics": {
+        "test": "auto",
+        "alpha": 0.05,
+        "posthoc": "holm"
+      },
+      "source_line": "2. Compare y across groups with box plots and pairwise comparisons (Holm adjustment).",
+      "id": "group_comparison_group_y"
+    },
+    {
+      "kind": "histogram",
+      "data": {
+        "x": "x2"
+      },
+      "labels": {
+        "x": "X2",
+        "y": "Count (observations)"
+      },
+      "title": "Distribution of X2",
+      "aesthetics": {
+        "bins": "auto",
+        "normalize": "count"
+      },
+      "source_line": "3. Draw a histogram of x2.",
+      "id": "histogram_x2"
+    }
+  ],
+  "limitations": [
+    "Task requests violin_plot (\"6. Do not remove outliers. 7. Provide a violin plot.\"); this pipeline does not implement it, so the delivered figure set answers the supported part only."
+  ],
+  "planner": {
+    "mode": "task-text-auto",
+    "task_path": "examples/example_task.md",
+    "requests_detected": [
+      {
+        "kind": "scatter",
+        "line": "1. Plot y against x1 with a scatter plot coloured by group, with a regression line.",
+        "columns": [
+          "y",
+          "x1",
+          "group"
+        ],
+        "regression": true,
+        "hue_hint": true
+      },
+      {
+        "kind": "group_comparison",
+        "line": "2. Compare y across groups with box plots and pairwise comparisons (Holm adjustment).",
+        "columns": [
+          "y"
+        ],
+        "posthoc": true
+      },
+      {
+        "kind": "histogram",
+        "line": "3. Draw a histogram of x2.",
+        "columns": [
+          "x2"
+        ]
+      }
+    ],
+    "requests_unresolved": [],
+    "unsupported_requests": [
+      {
+        "feature": "violin_plot",
+        "line": "6. Do not remove outliers. 7. Provide a violin plot."
+      }
+    ],
+    "export_hints": {
+      "dpi": 300,
+      "formats": [
+        "png",
+        "pdf"
+      ],
+      "unsupported_formats": [],
+      "width_mm": 90.0
+    },
+    "output_fields_requested": [
+      "key_findings",
+      "statistics"
+    ],
+    "contract_keys": [
+      "local_selftest",
+      "case_id"
+    ],
+    "units_from_column_names_or_dictionary": {},
+    "units_from_task_text": {},
+    "notes": [
+      "No unit stated for 'x1'; axis label uses the variable name only (no unit invented).",
+      "No unit stated for 'y'; axis label uses the variable name only (no unit invented).",
+      "No unit stated for 'group'; axis label uses the variable name only (no unit invented).",
+      "No unit stated for 'x2'; axis label uses the variable name only (no unit invented)."
+    ]
+  },
+  "contract_fields": [
+    "key_findings",
+    "statistics"
+  ]
+}

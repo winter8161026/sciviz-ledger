@@ -1,0 +1,989 @@
+{
+  "_notice": "ILLUSTRATIVE EXCERPT FROM SYNTHETIC WORKED-EXAMPLE RUN — NOT AN OFFICIAL CASE RESULT OR SCORE",
+  "schema_version": "sciviz-evidence-ledger/1.0",
+  "case_id": "SCIVIZ-EXAMPLE-001",
+  "status": "complete",
+  "summary": {
+    "headline": "合成演示：只展示接口、统计与发表导出，不是正式案例或科学结论。",
+    "figures_requested": 3,
+    "figures_rendered": 3,
+    "figure_ids": [
+      "fig1_group_box",
+      "fig2_scatter",
+      "fig3_corr"
+    ],
+    "rows_raw": 37,
+    "rows_clean": 37,
+    "columns": [
+      "__synthetic__",
+      "sample_id",
+      "group",
+      "category",
+      "status",
+      "x1",
+      "x2",
+      "x3",
+      "y",
+      "date"
+    ],
+    "warnings_count": 1
+  },
+  "input": {
+    "case_file": "<LOCAL_WORKSPACE>\\submission-9562cc8d\\outputs\\examples\\example_case.json",
+    "case_sha256": "535c1c2c31fc02b24f503261fe5f5f0d868543a7b4ad8191661eaa2829b83a04",
+    "plan_file": "<LOCAL_WORKSPACE>\\submission-9562cc8d\\outputs\\examples\\example_plan.json",
+    "plan_sha256": "72e93c1381918028897740edfd055111f48c1b10aea123e3fc32bed35c1660c9",
+    "source_spec_used": {
+      "type": "case_json",
+      "path": "records"
+    },
+    "provenance": {
+      "type": "case_json",
+      "json_path": "records",
+      "case_file": "<LOCAL_WORKSPACE>\\submission-9562cc8d\\outputs\\examples\\example_case.json",
+      "case_sha256": "535c1c2c31fc02b24f503261fe5f5f0d868543a7b4ad8191661eaa2829b83a04",
+      "row_number_base": 1
+    },
+    "source_table_sha256": "3b9b0dcc2eb001ec69e91574fa996b099557a7dd28709e0d0593d02ad89c7949"
+  },
+  "output_contract_snapshot": {
+    "example_only": true,
+    "expected_top_level": [
+      "case_id",
+      "status",
+      "figures",
+      "limitations",
+      "self_checks"
+    ]
+  },
+  "contract_alignment": {
+    "contract_location": "case.output_contract",
+    "contract_echoed": true,
+    "contract_sha256": "4077e2976bddab2b46940563aca60c24f36429554a8ee46fd8ab4140e700c1ca",
+    "output_contract_fields_preserved_verbatim": true,
+    "status": "echoed_pending_analyst_reconciliation",
+    "note": "The raw contract is echoed here. Use plan.extra_result for any additional top-level fields required by the actual task, then rerun and verify.",
+    "extra_result_keys_applied": [
+      "example_only"
+    ]
+  },
+  "data_quality": {
+    "n_rows_raw": 37,
+    "n_rows_clean": 37,
+    "n_columns": 10,
+    "columns": [
+      "__synthetic__",
+      "sample_id",
+      "group",
+      "category",
+      "status",
+      "x1",
+      "x2",
+      "x3",
+      "y",
+      "date"
+    ],
+    "missing_by_column_raw": {
+      "__synthetic__": 0,
+      "sample_id": 0,
+      "group": 0,
+      "category": 0,
+      "status": 0,
+      "x1": 0,
+      "x2": 2,
+      "x3": 1,
+      "y": 0,
+      "date": 0
+    },
+    "missing_by_column_clean": {
+      "__synthetic__": 0,
+      "sample_id": 0,
+      "group": 0,
+      "category": 0,
+      "status": 0,
+      "x1": 0,
+      "x2": 2,
+      "x3": 1,
+      "y": 0,
+      "date": 0
+    },
+    "declared_missing_codes": [
+      "NA"
+    ],
+    "missing_codes_by_column": {},
+    "changed_cells_to_null": 1,
+    "duplicate_groups": [
+      {
+        "rows": [
+          1,
+          37
+        ],
+        "count": 2
+      }
+    ],
+    "duplicates_flagged_count": 1,
+    "duplicate_rows_flagged": [
+      1,
+      37
+    ],
+    "duplicates_action": "flag",
+    "duplicate_rows_dropped": [],
+    "outlier_screening": [
+      {
+        "column": "x1",
+        "method": "iqr",
+        "group_by": null,
+        "groups": [
+          {
+            "group": null,
+            "n_numeric": 37,
+            "q1": 1.6167,
+            "q3": 2.7301,
+            "iqr": 1.1134000000000002,
+            "lower_fence": -0.053400000000000114,
+            "upper_fence": 4.4002,
+            "n_flagged": 1,
+            "flagged_row_ids": [
+              18
+            ]
+          }
+        ],
+        "n_flagged": 1,
+        "skipped": {}
+      },
+      {
+        "column": "x2",
+        "method": "iqr",
+        "group_by": null,
+        "groups": [
+          {
+            "group": null,
+            "n_numeric": 35,
+            "q1": 0.6936,
+            "q3": 1.81585,
+            "iqr": 1.12225,
+            "lower_fence": -0.9897749999999998,
+            "upper_fence": 3.499225,
+            "n_flagged": 1,
+            "flagged_row_ids": [
+              4
+            ]
+          }
+        ],
+        "n_flagged": 1,
+        "skipped": {
+          "missing_or_non_numeric": 2
+        }
+      },
+      {
+        "column": "x3",
+        "method": "iqr",
+        "group_by": null,
+        "groups": [
+          {
+            "group": null,
+            "n_numeric": 36,
+            "q1": -0.84755,
+            "q3": -0.331325,
+            "iqr": 0.516225,
+            "lower_fence": -1.6218875000000001,
+            "upper_fence": 0.44301250000000014,
+            "n_flagged": 1,
+            "flagged_row_ids": [
+              24
+            ]
+          }
+        ],
+        "n_flagged": 1,
+        "skipped": {
+          "missing_or_non_numeric": 1
+        }
+      },
+      {
+        "column": "y",
+        "method": "iqr",
+        "group_by": null,
+        "groups": [
+          {
+            "group": null,
+            "n_numeric": 37,
+            "q1": 7.4193,
+            "q3": 10.2916,
+            "iqr": 2.872300000000001,
+            "lower_fence": 3.1108499999999983,
+            "upper_fence": 14.600050000000003,
+            "n_flagged": 2,
+            "flagged_row_ids": [
+              6,
+              18
+            ]
+          }
+        ],
+        "n_flagged": 2,
+        "skipped": {}
+      }
+    ],
+    "outlier_flags_count": 5,
+    "outlier_action": "flag_only_never_dropped_or_winsorized",
+    "n_changes": 1,
+    "rules_applied": [
+      {
+        "rule": "missing-code normalization",
+        "parameters": {
+          "global_codes": [
+            "NA"
+          ],
+          "per_column": {}
+        },
+        "effect": "declared codes and empty cells become null; all other values retained verbatim"
+      },
+      {
+        "rule": "exact duplicate screening",
+        "parameters": {
+          "action": "flag"
+        },
+        "effect": "flag only by default; drop_exact removes later copies with a change record"
+      },
+      {
+        "rule": "outlier screening",
+        "parameters": {
+          "method": "iqr",
+          "columns": [
+            "x1",
+            "x2",
+            "x3",
+            "y"
+          ],
+          "group_by": null
+        },
+        "effect": "flag only; no truncation, winsorization, replacement or deletion"
+      }
+    ],
+    "warnings": [],
+    "missingness_note": "Missing numeric observations are removed pair-wise or list-wise only within the affected figure and are counted there.",
+    "numeric_coercion_audit": {
+      "x1": {
+        "n_numeric_ok": 37,
+        "n_null": 0,
+        "n_non_numeric": 0,
+        "non_numeric_examples": [],
+        "policy": "No invalid/non-numeric value is silently imputed; affected figure rows are excluded and counted."
+      },
+      "x2": {
+        "n_numeric_ok": 35,
+        "n_null": 2,
+        "n_non_numeric": 0,
+        "non_numeric_examples": [],
+        "policy": "No invalid/non-numeric value is silently imputed; affected figure rows are excluded and counted."
+      },
+      "x3": {
+        "n_numeric_ok": 36,
+        "n_null": 1,
+        "n_non_numeric": 0,
+        "non_numeric_examples": [],
+        "policy": "No invalid/non-numeric value is silently imputed; affected figure rows are excluded and counted."
+      },
+      "y": {
+        "n_numeric_ok": 37,
+        "n_null": 0,
+        "n_non_numeric": 0,
+        "non_numeric_examples": [],
+        "policy": "No invalid/non-numeric value is silently imputed; affected figure rows are excluded and counted."
+      }
+    },
+    "numeric_candidates_for_screening": [
+      "x1",
+      "x2",
+      "x3",
+      "y"
+    ],
+    "source_notes": [
+      "auto source: largest unambiguous inline table at JSON path 'records' (37 rows x 10 cols)"
+    ]
+  },
+  "figures": [
+    {
+      "kind": "group_comparison",
+      "title": "Synthetic outcome by group",
+      "caption": "Figure 1. Synthetic outcome by group. Boxes show the median (centre line) and interquartile range (box); whiskers extend to the most extreme observations within 1.5 times the IQR. Jittered points are individual observations. Group counts: Control n=13, DrugA n=12, DrugB n=12. Two-sided Kruskal-Wallis H(2) = 5.138, p = 0.077; epsilon squared = 0.09229; alpha=0.05. Follow-up pairwise tests used Holm adjustment across all pairs; see result.json figure statistics. Declared outliers were retained; missing values were excluded only for this figure. Synthetic data only: these distributions do not describe any drug or real cohort.",
+      "alt_text": "Grouped box strip chart of Synthetic outcome (arbitrary units) across Synthetic group with 3 groups.",
+      "annotation": "Kruskal-Wallis H(2) = 5.138, p = 0.077; epsilon squared = 0.09229\nPairwise Holm-adjusted results are in the figure table.",
+      "labels": {
+        "x": "Synthetic group",
+        "y": "Synthetic outcome (arbitrary units)"
+      },
+      "files": [
+        "figures/fig1_group_box.svg",
+        "figures/fig1_group_box.pdf",
+        "figures/fig1_group_box.png"
+      ],
+      "data_tables": [
+        "data/fig1_group_box_plotted.csv",
+        "data/fig1_group_box_summary.csv",
+        "data/fig1_group_box_pairwise.csv"
+      ],
+      "encoding_map": {
+        "x_position": "categorical group label on x axis",
+        "y_position": "Synthetic outcome (arbitrary units)",
+        "mark": "box_strip",
+        "groups_in_order": [
+          "Control",
+          "DrugA",
+          "DrugB"
+        ],
+        "group_to_style": {
+          "Control": {
+            "color": "#0072B2",
+            "marker": "o",
+            "linestyle": "-",
+            "hatch": ""
+          },
+          "DrugA": {
+            "color": "#D55E00",
+            "marker": "s",
+            "linestyle": "--",
+            "hatch": "//"
+          },
+          "DrugB": {
+            "color": "#009E73",
+            "marker": "^",
+            "linestyle": ":",
+            "hatch": "\\\\"
+          }
+        },
+        "error_bar": null
+      },
+      "statistics": {
+        "alpha": 0.05,
+        "confidence": 0.95,
+        "primary": {
+          "test": "kruskal",
+          "result": {
+            "method": "Kruskal-Wallis H",
+            "k": 3,
+            "n": 37,
+            "alpha": 0.05,
+            "H": 5.137713738543623,
+            "df": 2,
+            "p_value": 0.07662308558307442,
+            "epsilon_squared": 0.0922856981924595,
+            "ties_present": true,
+            "group_mean_ranks": {
+              "0": 18.692307692307693,
+              "1": 24.166666666666668,
+              "2": 14.166666666666666
+            },
+            "scipy_H": 5.137713738543623,
+            "scipy_p_value": 0.07662308558307442,
+            "significant_at_alpha": false
+          },
+          "annotation": "Kruskal-Wallis H(2) = 5.138, p = 0.077; epsilon squared = 0.09229"
+        },
+        "assumptions": {
+          "alpha": 0.05,
+          "normality_by_group": {
+            "Control": {
+              "n": 13,
+              "alpha": 0.05,
+              "method": "Shapiro-Wilk",
+              "statistic": 0.8708989733817566,
+              "p_value": 0.0537741470123854,
+              "normal_at_alpha": true,
+              "note": null,
+              "backend": "scipy 1.18.1"
+            },
+            "DrugA": {
+              "n": 12,
+              "alpha": 0.05,
+              "method": "Shapiro-Wilk",
+              "statistic": 0.9228061813463794,
+              "p_value": 0.3100206558308237,
+              "normal_at_alpha": true,
+              "note": null,
+              "backend": "scipy 1.18.1"
+            },
+            "DrugB": {
+              "n": 12,
+              "alpha": 0.05,
+              "method": "Shapiro-Wilk",
+              "statistic": 0.699235540276539,
+              "p_value": 0.000828471843403003,
+              "normal_at_alpha": false,
+              "note": null,
+              "backend": "scipy 1.18.1"
+            }
+          },
+          "variance_homogeneity_brown_forsythe": {
+            "method": "Levene-Brown-Forsythe (center=median)",
+            "alpha": 0.05,
+            "statistic": 1.3620662493818947,
+            "df1": 2,
+            "df2": 34,
+            "p_value": 0.2697523979008716,
+            "equal_variance_at_alpha": true
+          },
+          "selection_rule": "auto policy routes to Kruskal-Wallis when at least one group fails normality or normality cannot be established",
+          "pairwise_adjustment": "Holm step-down across all group pairs"
+        }
+      }
+    },
+    {
+      "kind": "scatter",
+      "title": "Synthetic outcome against covariate x1",
+      "caption": "Figure 2. Synthetic outcome against covariate x1. Each point is one source row (37 complete pairs); points are coloured and shaped by Synthetic group. Lines are ordinary least-squares fits over the observed x range only; they do not imply causation. Group-specific correlations and fits use 3 group(s); pooled correlation is descriptive only. Missing pairs and non-numeric values were excluded only for this figure and counted in result.json. Synthetic data only; colour/shape encode the synthetic group. Group fits describe this fixture, not a causal effect.",
+      "alt_text": "Scatter plot of Synthetic outcome (arbitrary units) against Synthetic covariate x1 (arbitrary units) with 37 points and least-squares lines.",
+      "annotation": "Control: r = 0.8218, p < 0.001, n = 13\nDrugA: r = 0.6021, p = 0.038, n = 12\nDrugB: r = 0.4176, p = 0.177, n = 12\nPooled Pearson r = 0.4971 (descriptive)",
+      "labels": {
+        "x": "Synthetic covariate x1 (arbitrary units)",
+        "y": "Synthetic outcome (arbitrary units)",
+        "hue": "Synthetic group"
+      },
+      "files": [
+        "figures/fig2_scatter.svg",
+        "figures/fig2_scatter.pdf",
+        "figures/fig2_scatter.png"
+      ],
+      "data_tables": [
+        "data/fig2_scatter_plotted.csv",
+        "data/fig2_scatter_regression_fits.csv"
+      ],
+      "encoding_map": {
+        "x_position": "Synthetic covariate x1 (arbitrary units)",
+        "y_position": "Synthetic outcome (arbitrary units)",
+        "each_mark": "exactly one complete source row (__row_id__ in plotted table)",
+        "group_to_style": {
+          "Control": {
+            "color": "#0072B2",
+            "marker": "o",
+            "linestyle": "-",
+            "hatch": ""
+          },
+          "DrugA": {
+            "color": "#D55E00",
+            "marker": "s",
+            "linestyle": "--",
+            "hatch": "//"
+          },
+          "DrugB": {
+            "color": "#009E73",
+            "marker": "^",
+            "linestyle": ":",
+            "hatch": "\\\\"
+          }
+        },
+        "regression_lines": [
+          {
+            "group": "Control",
+            "from_x": 0.5706,
+            "to_x": 3.4872,
+            "origin": "OLS coefficients in statistics.regression_fits"
+          },
+          {
+            "group": "DrugA",
+            "from_x": 1.7845,
+            "to_x": 3.5162,
+            "origin": "OLS coefficients in statistics.regression_fits"
+          },
+          {
+            "group": "DrugB",
+            "from_x": 0.2468,
+            "to_x": 4.9125,
+            "origin": "OLS coefficients in statistics.regression_fits"
+          }
+        ]
+      },
+      "statistics": {
+        "n_complete_pairs": 37,
+        "excluded": {
+          "missing_x": 0,
+          "missing_y": 0,
+          "missing_hue": 0,
+          "invalid_x": 0,
+          "invalid_y": 0,
+          "invalid_examples": []
+        },
+        "by_group_correlation": [
+          {
+            "group": "Control",
+            "n": 13,
+            "correlation": {
+              "pearson": {
+                "method": "pearson",
+                "n": 13,
+                "confidence_level": 0.95,
+                "alpha": 0.05,
+                "alternative": "two-sided",
+                "statistic": 0.8217512094445208,
+                "statistic_name": "Pearson r",
+                "r_squared": 0.6752750502235327,
+                "t": 4.782763049976321,
+                "df": 11,
+                "p_value": 0.0005688814505943938,
+                "testable": true,
+                "ci": [
+                  0.49479617674938237,
+                  0.9449078859814035
+                ],
+                "ci_method": "Fisher_z",
+                "ci_level": 0.95,
+                "significant_at_alpha": true
+              },
+              "spearman": {
+                "method": "spearman",
+                "n": 13,
+                "confidence_level": 0.95,
+                "alpha": 0.05,
+                "alternative": "two-sided",
+                "statistic": 0.790633608815427,
+                "statistic_name": "Spearman rho",
+                "r_squared": 0.6251015033885057,
+                "t": 4.282671514795844,
+                "df": 11,
+                "p_value": 0.0012929227795952652,
+                "testable": true,
+                "ci": [
+                  0.1858757062146893,
+                  0.9725064233480466
+                ],
+                "ci_method": "percentile_bootstrap_pairs",
+                "bootstrap_resamples": 79,
+                "seed": 20261219,
+                "ci_level": 0.95,
+                "significant_at_alpha": true
+              },
+              "primary_method": "pearson",
+              "primary": {
+                "method": "pearson",
+                "n": 13,
+                "confidence_level": 0.95,
+                "alpha": 0.05,
+                "alternative": "two-sided",
+                "statistic": 0.8217512094445208,
+                "statistic_name": "Pearson r",
+                "r_squared": 0.6752750502235327,
+                "t": 4.782763049976321,
+                "df": 11,
+                "p_value": 0.0005688814505943938,
+                "testable": true,
+                "ci": [
+                  0.49479617674938237,
+                  0.9449078859814035
+                ],
+                "ci_method": "Fisher_z",
+                "ci_level": 0.95,
+                "significant_at_alpha": true
+              }
+            }
+          },
+          {
+            "group": "DrugA",
+            "n": 12,
+            "correlation": {
+              "pearson": {
+                "method": "pearson",
+                "n": 12,
+                "confidence_level": 0.95,
+                "alpha": 0.05,
+                "alternative": "two-sided",
+                "statistic": 0.6020610685431036,
+                "statistic_name": "Pearson r",
+                "r_squared": 0.3624775302552637,
+                "t": 2.3844751289395627,
+                "df": 10,
+                "p_value": 0.03831847184570961,
+                "testable": true,
+                "ci": [
+                  0.04302593803372689,
+                  0.873981320431623
+                ],
+                "ci_method": "Fisher_z",
+                "ci_level": 0.95,
+                "significant_at_alpha": true
+              },
+              "spearman": {
+                "method": "spearman",
+                "n": 12,
+                "confidence_level": 0.95,
+                "alpha": 0.05,
+                "alternative": "two-sided",
+                "statistic": 0.4755244755244755,
+                "statistic_name": "Spearman rho",
+                "r_squared": 0.22612352682282752,
+                "t": 1.7093738402556635,
+                "df": 10,
+                "p_value": 0.11817595701303177,
+                "testable": true,
+                "ci": [
+                  -0.0880831482069184,
+                  0.8502754663931
+                ],
+                "ci_method": "percentile_bootstrap_pairs",
+                "bootstrap_resamples": 79,
+                "seed": 20261219,
+                "ci_level": 0.95,
+                "significant_at_alpha": false
+              },
+              "primary_method": "pearson",
+              "primary": {
+                "method": "pearson",
+                "n": 12,
+                "confidence_level": 0.95,
+                "alpha": 0.05,
+                "alternative": "two-sided",
+                "statistic": 0.6020610685431036,
+                "statistic_name": "Pearson r",
+                "r_squared": 0.3624775302552637,
+                "t": 2.3844751289395627,
+                "df": 10,
+                "p_value": 0.03831847184570961,
+                "testable": true,
+                "ci": [
+                  0.04302593803372689,
+                  0.873981320431623
+                ],
+                "ci_method": "Fisher_z",
+                "ci_level": 0.95,
+                "significant_at_alpha": true
+              }
+            }
+          },
+          {
+            "group": "DrugB",
+            "n": 12,
+            "correlation": {
+              "pearson": {
+                "method": "pearson",
+                "n": 12,
+                "confidence_level": 0.95,
+                "alpha": 0.05,
+                "alternative": "two-sided",
+                "statistic": 0.41758110705730345,
+                "statistic_name": "Pearson r",
+                "r_squared": 0.17437398097120313,
+                "t": 1.4532795281121518,
+                "df": 10,
+                "p_value": 0.17679596767626216,
+                "testable": true,
+                "ci": [
+                  -0.20559032959890527,
+                  0.7998082895174792
+                ],
+                "ci_method": "Fisher_z",
+                "ci_level": 0.95,
+                "significant_at_alpha": false
+              },
+              "spearman": {
+                "method": "spearman",
+                "n": 12,
+                "confidence_level": 0.95,
+                "alpha": 0.05,
+                "alternative": "two-sided",
+                "statistic": 0.6783216783216783,
+                "statistic_name": "Spearman rho",
+                "r_squared": 0.46012029928113846,
+                "t": 2.9193569373299035,
+                "df": 10,
+                "p_value": 0.01531732905328173,
+                "testable": true,
+                "ci": [
+                  0.10127839475012625,
+                  0.956243622949533
+                ],
+                "ci_method": "percentile_bootstrap_pairs",
+                "bootstrap_resamples": 79,
+                "seed": 20261219,
+                "ci_level": 0.95,
+                "significant_at_alpha": true
+              },
+              "primary_method": "pearson",
+              "primary": {
+                "method": "pearson",
+                "n": 12,
+                "confidence_level": 0.95,
+                "alpha": 0.05,
+                "alternative": "two-sided",
+                "statistic": 0.41758110705730345,
+                "statistic_name": "Pearson r",
+                "r_squared": 0.17437398097120313,
+                "t": 1.4532795281121518,
+                "df": 10,
+                "p_value": 0.17679596767626216,
+                "testable": true,
+                "ci": [
+                  -0.20559032959890527,
+                  0.7998082895174792
+                ],
+                "ci_method": "Fisher_z",
+                "ci_level": 0.95,
+                "significant_at_alpha": false
+              }
+            }
+          }
+        ],
+        "regression_fits": [
+          {
+            "group": "Control",
+            "n": 13,
+            "intercept": 5.0274808059962055,
+            "slope": 1.6998102732125346,
+            "slope_ci": [
+              0.9175726529878364,
+              2.4820478934372328
+            ],
+            "r_squared": 0.6752750502235328,
+            "adjusted_r_squared": 0.645754600243854,
+            "p_value_slope": 0.0005688814505943936,
+            "f_p_value": 0.0005688814505943936,
+            "rmse": 1.0656829330298334,
+            "x_min": 0.5706,
+            "x_max": 3.4872,
+            "y_at_x_min": 5.997392547891278,
+            "y_at_x_max": 10.955059190742958
+          },
+          {
+            "group": "DrugA",
+            "n": 12,
+            "intercept": 5.352078697603872,
+            "slope": 1.5964309707684095,
+            "slope_ci": [
+              0.10466876813004755,
+              3.088193173406771
+            ],
+            "r_squared": 0.36247753025526386,
+            "adjusted_r_squared": 0.2987252832807903,
+            "p_value_slope": 0.03831847184571038,
+            "f_p_value": 0.03831847184570958,
+            "rmse": 1.0125226267402914,
+            "x_min": 1.7845,
+            "x_max": 3.5162,
+            "y_at_x_min": 8.200909764940098,
+            "y_at_x_max": 10.965449277019754
+          },
+          {
+            "group": "DrugB",
+            "n": 12,
+            "intercept": 5.851031989043133,
+            "slope": 1.688859012192637,
+            "slope_ci": [
+              -0.9004655518723563,
+              4.27818357625763
+            ],
+            "r_squared": 0.174373980971203,
+            "adjusted_r_squared": 0.09181137906832326,
+            "p_value_slope": 0.1767959676762625,
+            "f_p_value": 0.1767959676762625,
+            "rmse": 4.497821177562588,
+            "x_min": 0.2468,
+            "x_max": 4.9125,
+            "y_at_x_min": 6.267842393252275,
+            "y_at_x_max": 14.14755188643946
+          }
+        ]
+      }
+    },
+    {
+      "kind": "correlation_heatmap",
+      "title": "Synthetic correlation structure",
+      "caption": "Figure 3. Synthetic correlation structure. Pairwise-complete Pearson correlations among 4 variables; each cell gives r, with n ranging from 34 to 37. The colour scale is fixed at -1 to +1 and every numeric r is printed. An asterisk marks Benjamini-Hochberg q < 0.05 across 6 testable pairs. Correlations are descriptive associations and do not establish causation. Largest absolute coefficient: x1 vs x3, r = -0.5058. Synthetic numeric columns only; asterisks mark BH q < 0.05. These are associations in generated rows.",
+      "alt_text": "Heatmap of pearson correlations among 4 variables with numeric values and a fixed -1 to +1 colour scale.",
+      "annotation": "n pairs testable = 6; range of pairwise n = 34-37",
+      "labels": {
+        "x": "Synthetic variable",
+        "y": "Synthetic variable"
+      },
+      "files": [
+        "figures/fig3_corr.svg",
+        "figures/fig3_corr.pdf",
+        "figures/fig3_corr.png"
+      ],
+      "data_tables": [
+        "data/fig3_corr_pairs.csv"
+      ],
+      "encoding_map": {
+        "row": "variable i",
+        "column": "variable j",
+        "colour_and_text": "pairwise same r_matrix entry",
+        "colour_domain": [
+          -1,
+          1
+        ],
+        "masked_upper_triangle_if": "lower",
+        "asterisk": "BH q_value_bh < alpha; exact q in q_value_bh matrix"
+      },
+      "statistics": {
+        "method": "pearson",
+        "r_matrix": [
+          [
+            1.0,
+            0.4276578383981086,
+            -0.5058141932423296,
+            0.49714851866926396
+          ],
+          [
+            0.4276578383981086,
+            1.0,
+            -0.26890336175709406,
+            0.21081513494870366
+          ],
+          [
+            -0.5058141932423296,
+            -0.26890336175709406,
+            1.0,
+            -0.2731890628911716
+          ],
+          [
+            0.49714851866926396,
+            0.21081513494870366,
+            -0.2731890628911716,
+            1.0
+          ]
+        ],
+        "n_pairwise_matrix": [
+          [
+            37,
+            35,
+            36,
+            37
+          ],
+          [
+            35,
+            35,
+            34,
+            35
+          ],
+          [
+            36,
+            34,
+            36,
+            36
+          ],
+          [
+            37,
+            35,
+            36,
+            37
+          ]
+        ],
+        "q_bh_matrix": [
+          [
+            0.0,
+            0.020778274751994025,
+            0.0052385855510225475,
+            0.0052385855510225475
+          ],
+          [
+            0.020778274751994025,
+            0.0,
+            0.14891834864088227,
+            0.22412852226548252
+          ],
+          [
+            0.0052385855510225475,
+            0.14891834864088227,
+            0.0,
+            0.14891834864088227
+          ],
+          [
+            0.0052385855510225475,
+            0.22412852226548252,
+            0.14891834864088227,
+            0.0
+          ]
+        ],
+        "n_testable_pairs": 6,
+        "strongest_pair": {
+          "var1": "x1",
+          "var2": "x3",
+          "n_pairwise_complete": 36,
+          "r": -0.5058141932423296,
+          "ci_low": -0.7154567339847149,
+          "ci_high": -0.21260948214771924,
+          "p_value_two_sided": 0.0016489138132227835,
+          "result": {
+            "method": "pearson",
+            "n": 36,
+            "confidence_level": 0.95,
+            "alpha": 0.05,
+            "alternative": "two-sided",
+            "statistic": -0.5058141932423296,
+            "statistic_name": "Pearson r",
+            "r_squared": 0.2558479980853887,
+            "t": -3.419004267502819,
+            "df": 34,
+            "p_value": 0.0016489138132227835,
+            "testable": true,
+            "ci": [
+              -0.7154567339847149,
+              -0.21260948214771924
+            ],
+            "ci_method": "Fisher_z",
+            "ci_level": 0.95,
+            "significant_at_alpha": true
+          },
+          "p_value_holm": 0.009893482879336701,
+          "q_value_bh": 0.0052385855510225475
+        }
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "data-001",
+      "kind": "data_inventory",
+      "text": "The source snapshot has 37 rows and 10 columns; 37 rows remain after declared cleaning.",
+      "evidence_pointers": [
+        "/data_quality/n_rows_raw",
+        "/data_quality/n_rows_clean"
+      ]
+    },
+    {
+      "claim_id": "figure-001",
+      "kind": "figure_bound_result",
+      "text": "Kruskal-Wallis H(2) = 5.138, p = 0.077; epsilon squared = 0.09229",
+      "figure_id": "fig1_group_box",
+      "evidence_pointers": [
+        "/figures/0/statistics/primary",
+        "/figures/0/caption"
+      ]
+    },
+    {
+      "claim_id": "figure-002",
+      "kind": "figure_bound_result",
+      "text": "Control: r = 0.8218, p < 0.001, n = 13",
+      "figure_id": "fig2_scatter",
+      "evidence_pointers": [
+        "/figures/1/statistics/overall_correlation",
+        "/figures/1/caption"
+      ]
+    },
+    {
+      "claim_id": "figure-003",
+      "kind": "figure_bound_result",
+      "text": "n pairs testable = 6; range of pairwise n = 34-37",
+      "figure_id": "fig3_corr",
+      "evidence_pointers": [
+        "/figures/2/statistics/pairs",
+        "/figures/2/caption"
+      ]
+    }
+  ],
+  "uncertainty": {
+    "default_confidence": 0.95,
+    "interpretation": "Statistical uncertainty is reported numerically in each figure's statistics; visual intervals are defined in the caption and are never undefined error bars.",
+    "causal_status": "observational_association_only",
+    "multiple_comparisons": "Only where stated (pairwise group follow-ups use Holm; correlation heatmap stars use BH q)."
+  },
+  "limitations": [
+    "Synthetic worked-example only; every row is generated and must not be read as a scientific finding.",
+    "All statistical results are associations in the observed data; the pipeline performs no causal identification.",
+    "Cleaning is limited to explicitly declared missing-value codes, optional exact-duplicate dropping, and flag-only outlier screening; it does not impute or winsorize.",
+    "Figures and inferences apply only to the supplied table snapshot and declared variable definitions; generalisation is not assumed."
+  ],
+  "self_checks": {
+    "total": 28,
+    "passed_count": 28,
+    "all_passed": true,
+    "failed": []
+  },
+  "example_only": true
+}

@@ -1,0 +1,136 @@
+{
+  "schema": "sciviz-plan/1",
+  "case_id": "SCIVIZ-EXAMPLE-001",
+  "headline": "合成演示：只展示接口、统计与发表导出，不是正式案例或科学结论。",
+  "source": "auto",
+  "report_language": "zh",
+  "theme": {
+    "name": "example-600dpi",
+    "width_mm": 180,
+    "dpi": 600,
+    "formats": [
+      "svg",
+      "pdf",
+      "png"
+    ],
+    "palette": "okabe_ito",
+    "font_min_pt": 7
+  },
+  "data_dictionary": {
+    "group": "Synthetic group (Control/DrugA/DrugB); not a real treatment",
+    "x1": "Synthetic continuous covariate 1 (arbitrary units)",
+    "x2": "Synthetic continuous covariate 2 (arbitrary units); contains declared NA and null",
+    "x3": "Synthetic continuous covariate 3 (arbitrary units); contains null",
+    "y": "Synthetic continuous outcome (arbitrary units)",
+    "category": "Synthetic ordered-looking category, used only as labels",
+    "status": "Synthetic binary status for composition demonstration",
+    "date": "Synthetic calendar date for temporal-order demonstration"
+  },
+  "cleaning": {
+    "missing_codes": [
+      "NA"
+    ],
+    "duplicates": {
+      "action": "flag"
+    },
+    "outliers": {
+      "columns": "auto",
+      "method": "iqr"
+    },
+    "numeric": [
+      "x1",
+      "x2",
+      "x3",
+      "y"
+    ]
+  },
+  "figures": [
+    {
+      "id": "fig1_group_box",
+      "kind": "group_comparison",
+      "title": "Synthetic outcome by group",
+      "caption": "Synthetic data only: these distributions do not describe any drug or real cohort.",
+      "labels": {
+        "x": "Synthetic group",
+        "y": "Synthetic outcome (arbitrary units)"
+      },
+      "data": {
+        "x": "group",
+        "y": "y",
+        "order": [
+          "Control",
+          "DrugA",
+          "DrugB"
+        ]
+      },
+      "aesthetics": {
+        "mark": "box_strip"
+      },
+      "statistics": {
+        "test": "auto",
+        "alpha": 0.05,
+        "posthoc": "holm"
+      }
+    },
+    {
+      "id": "fig2_scatter",
+      "kind": "scatter",
+      "title": "Synthetic outcome against covariate x1",
+      "caption": "Synthetic data only; colour/shape encode the synthetic group. Group fits describe this fixture, not a causal effect.",
+      "labels": {
+        "x": "Synthetic covariate x1 (arbitrary units)",
+        "y": "Synthetic outcome (arbitrary units)",
+        "hue": "Synthetic group"
+      },
+      "data": {
+        "x": "x1",
+        "y": "y",
+        "hue": "group",
+        "hue_order": [
+          "Control",
+          "DrugA",
+          "DrugB"
+        ]
+      },
+      "statistics": {
+        "correlation": "pearson",
+        "regression": true,
+        "by_group": true,
+        "bootstrap_B": 79,
+        "alpha": 0.05
+      }
+    },
+    {
+      "id": "fig3_corr",
+      "kind": "correlation_heatmap",
+      "title": "Synthetic correlation structure",
+      "caption": "Synthetic numeric columns only; asterisks mark BH q < 0.05. These are associations in generated rows.",
+      "labels": {
+        "x": "Synthetic variable",
+        "y": "Synthetic variable"
+      },
+      "data": {
+        "columns": [
+          "x1",
+          "x2",
+          "x3",
+          "y"
+        ],
+        "method": "pearson"
+      },
+      "aesthetics": {
+        "triangle": "lower"
+      },
+      "statistics": {
+        "method": "pearson",
+        "alpha": 0.05
+      }
+    }
+  ],
+  "limitations": [
+    "Synthetic worked-example only; every row is generated and must not be read as a scientific finding."
+  ],
+  "extra_result": {
+    "example_only": true
+  }
+}

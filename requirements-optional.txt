@@ -1,0 +1,10 @@
+# SciViz Ledger runs with the Python standard library alone (SVG fallback).
+# Install the following only for full publication exports and enhanced inference.
+# Tested locally with Python 3.12.14:
+matplotlib==3.10.0
+scipy==1.18.1
+numpy==2.3.5
+# Matplotlib also uses its normal transitive dependencies
+# (contourpy, cycler, fonttools, kiwisolver, packaging, pillow, pyparsing,
+#  python-dateutil), installed automatically by pip.
+# No package is bundled with this text-only submission.

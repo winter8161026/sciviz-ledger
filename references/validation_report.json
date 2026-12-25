@@ -1,0 +1,193 @@
+{
+  "schema": "sciviz-validation-report/1",
+  "tool_version": "1.1.0",
+  "generated_at": "2026-12-25T17:04:12Z",
+  "official": false,
+  "note": "Local engineering self-tests and public-snapshot stress runs; not the organizer's hidden cases, not official scores or whiteboard comparisons.",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "matplotlib": null
+  },
+  "selftest": {
+    "stdlib_only": {
+      "passed": 65,
+      "total": 65,
+      "skipped": [
+        {
+          "id": "mpl_full_export_branch",
+          "reason": "matplotlib not importable or --skip-optional"
+        },
+        {
+          "id": "baseline_proxy_comparison",
+          "reason": "matplotlib not importable or --skip-optional"
+        }
+      ]
+    },
+    "matplotlib": {
+      "passed": 84,
+      "total": 84,
+      "skipped": []
+    }
+  },
+  "public_snapshot_auto_runs": {
+    "iris": {
+      "case_id": "LOCAL-STRESS-IRIS-BEZDEK",
+      "status": "complete",
+      "self_checks": "22/22",
+      "figures": [
+        {
+          "id": "group_comparison_species_petal_length_cm",
+          "kind": "group_comparison",
+          "title": "Petal Length (cm) by Species"
+        },
+        {
+          "id": "scatter_petal_length_cm_petal_width_cm_species",
+          "kind": "scatter",
+          "title": "Petal Width (cm) against Petal Length (cm) by Species"
+        }
+      ],
+      "autofill": {
+        "statistics": "/statistical_results"
+      },
+      "theme": {
+        "width_mm": 90.0,
+        "dpi": 300,
+        "formats": [
+          "png",
+          "pdf"
+        ]
+      }
+    },
+    "wine": {
+      "case_id": "LOCAL-STRESS-WINE",
+      "status": "complete",
+      "self_checks": "33/33",
+      "figures": [
+        {
+          "id": "correlation_heatmap_12vars",
+          "kind": "correlation_heatmap",
+          "title": "Pearson correlations among 12 variables"
+        },
+        {
+          "id": "group_comparison_class_alcohol",
+          "kind": "group_comparison",
+          "title": "Alcohol by Class"
+        },
+        {
+          "id": "group_comparison_class_flavanoids",
+          "kind": "group_comparison",
+          "title": "Flavanoids by Class"
+        },
+        {
+          "id": "histogram_proline",
+          "kind": "histogram",
+          "title": "Distribution of Proline"
+        }
+      ],
+      "autofill": {
+        "statistics": "/statistical_results",
+        "key_findings": "/summary"
+      },
+      "theme": {
+        "width_mm": 180.0,
+        "dpi": 600,
+        "formats": [
+          "png",
+          "pdf"
+        ]
+      }
+    },
+    "concrete": {
+      "case_id": "LOCAL-STRESS-CONCRETE",
+      "status": "complete",
+      "self_checks": "27/27",
+      "figures": [
+        {
+          "id": "scatter_cement_kg_m3_compressive_strength_mpa",
+          "kind": "scatter",
+          "title": "Compressive Strength (MPa) against Cement (kg/m³)"
+        },
+        {
+          "id": "histogram_compressive_strength_mpa",
+          "kind": "histogram",
+          "title": "Distribution of Compressive Strength (MPa)"
+        },
+        {
+          "id": "line_age_days_compressive_strength_mpa",
+          "kind": "line",
+          "title": "Mean Compressive Strength (MPa) over Age (days)"
+        }
+      ],
+      "autofill": {
+        "statistics": "/statistical_results",
+        "key_findings": "/summary"
+      },
+      "theme": {
+        "width_mm": 90.0,
+        "dpi": 300,
+        "formats": [
+          "png",
+          "pdf"
+        ]
+      }
+    },
+    "iris_sqlite": {
+      "case_id": "LOCAL-STRESS-IRIS-SQLITE",
+      "status": "complete",
+      "self_checks": "21/21",
+      "figures": [
+        {
+          "id": "group_comparison_species_sepal_width_cm",
+          "kind": "group_comparison",
+          "title": "Sepal Width (cm) by Species"
+        },
+        {
+          "id": "bar_species",
+          "kind": "bar",
+          "title": "Number of observations by Species"
+        }
+      ],
+      "autofill": {
+        "statistics": "/statistical_results"
+      },
+      "theme": {
+        "width_mm": 90.0,
+        "dpi": 300,
+        "formats": [
+          "png",
+          "pdf"
+        ]
+      }
+    }
+  },
+  "baseline_proxy_comparison": {
+    "case_id": "LOCAL-STRESS-IRIS-BEZDEK",
+    "figures_compared": [
+      "group_comparison_species_petal_length_cm",
+      "scatter_petal_length_cm_petal_width_cm_species"
+    ],
+    "skill_items_passed": 12,
+    "baseline_items_passed": 3,
+    "items_total": 12,
+    "baseline_png_dpi": [
+      100.0
+    ],
+    "not_claimed": [
+      "The proxy is not the platform's base Agent; official quality/efficiency gains are measured by the platform's fixed-case replay.",
+      "Both sides start from the same cleaned table, so cleaning differences are not part of this comparison.",
+      "Wall-clock seconds cover local rendering only and exclude model steps."
+    ]
+  },
+  "official_history": [
+    {
+      "version": "1.0.0",
+      "attempt_id": 171519,
+      "score": 71,
+      "outcome": "partial",
+      "scored_at": "2026-12-19T17:31:59+00:00",
+      "source": "playground status --attempt-id 171519 (harbor_worker)",
+      "github_link": false
+    }
+  ]
+}
